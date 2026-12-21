@@ -41,5 +41,19 @@
 
 
     "modmenu.descriptionTranslation.yo_bombs": "Adds explosives as a weapon and a useful tool.",
-    "fml.menu.mods.info.description.yo_bombs": "Adds explosives as a weapon and a useful tool."
+    "fml.menu.mods.info.description.yo_bombs": "Adds explosives as a weapon and a useful tool.",
+  "yo_bombs.telemetry.title": "Yori3o • Optional analytics",
+  "yo_bombs.telemetry.info": "Help yori3o understand how the mods are used. This profile can send yori3o.com a random installation ID, session ID, start time, Minecraft and loader versions, yori3o mods and versions, game language, session length and time in worlds. No player names or server addresses. Session details expire after 30 days, activity days after 61. Totals are retained. You can turn this off here.",
+  "yo_bombs.telemetry.confirm_info": "Stop analytics and delete session data and activity for this installation from yori3o.com? Overall anonymous totals stay. A temporary ID hash blocks delayed requests for 8 days. If offline, deletion will retry on the next launch.",
+  "yo_bombs.telemetry.on": "Analytics on",
+  "yo_bombs.telemetry.off": "Analytics off",
+  "yo_bombs.telemetry.enable": "Enable analytics",
+  "yo_bombs.telemetry.disable": "Turn off analytics",
+  "yo_bombs.telemetry.delete": "Delete my data…",
+  "yo_bombs.telemetry.confirm": "Turn off and delete",
+  "yo_bombs.telemetry.cancel": "Cancel",
+  "yo_bombs.telemetry.done": "Done",
+  "yo_bombs.telemetry.deleted": "Data deleted • Analytics off",
+  "yo_bombs.telemetry.waiting": "Waiting for deletion • Analytics off",
+  "yo_bombs.telemetry.error": "Check permissions for the config folder"
 }
