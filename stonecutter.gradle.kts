@@ -12,6 +12,6 @@ stonecutter parameters {
 
 tasks.register("buildAll") {
     group = "build"
-    description = "Build and collect all eight Minecraft/loader variants."
+    description = "Build and collect all ten Minecraft/loader variants."
     dependsOn(stonecutter.versions.map { ":${it.project}:buildAndCollect" })
 }

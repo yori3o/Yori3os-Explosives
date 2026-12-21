@@ -13,7 +13,7 @@ PROPERTIES = tomllib.loads((ROOT / "stonecutter.properties.toml").read_text("utf
 VERSION = PROPERTIES["mod"]["version"]
 OUTPUT = ROOT / "build" / "libs" / VERSION
 ITEMS = {"bomb", "grenade", "dynamite", "sticky_bomb", "sticky_grenade", "sticky_dynamite"}
-VERSIONS = ("1.21.1", "26.1", "26.2", "26.3")
+VERSIONS = ("1.21.1", "26.1", "26.2", "26.3", "26.4")
 
 
 def require(condition, message):
@@ -92,7 +92,8 @@ def main():
     checksums = []
     for minecraft in VERSIONS:
         for loader in ("fabric", "neoforge"):
-            filename = f"yo_bombs-{loader}-{VERSION}+{minecraft}.jar"
+            game = {"26.4": "26.4.1", "26.1": "26.1.2"}.get(minecraft, minecraft)
+            filename = f"yo_bombs-{loader}-{VERSION}+{game}.jar"
             path = OUTPUT / filename
             require(path.is_file(), f"Build first: missing {path}")
             check_jar(path, minecraft, loader)
@@ -104,7 +105,7 @@ def main():
                 checksums.append(f"{hashlib.sha256(artifact.read_bytes()).hexdigest()}  {artifact.name}")
             print(f"OK {filename}")
     (OUTPUT / "SHA256SUMS.txt").write_text("\n".join(checksums) + "\n", "utf-8")
-    print("Verified all 8 mod JARs and 8 source JARs.")
+    print("Verified all 10 mod JARs and 10 source JARs.")
 
 
 if __name__ == "__main__":
