@@ -110,7 +110,6 @@ tasks {
             register("version", sc.properties["mod.version"])
             register("minecraft", sc.properties["mod.mc_compat"])
             register("java", requiredJava.majorVersion)
-            register("loader", sc.properties["deps.fabric_loader"])
         }
 
         filesMatching("fabric.mod.json") { expand(props) }
