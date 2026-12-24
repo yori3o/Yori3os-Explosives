@@ -44,6 +44,6 @@
     "fml.menu.mods.info.description.yo_bombs": "Adds explosives as a weapon and a useful tool.",
   "yo_bombs.telemetry.title": "Analytics",
   "yo_bombs.telemetry.open": "Open…",
-  "yo_bombs.telemetry.info": "Shared Yo Telemetry settings for Yori3o mods. Basic analytics is on by default.",
+  "yo_bombs.telemetry.info": "Shared Yori3o's Telemetry settings for Yori3o mods. Basic analytics is on by default.",
   "yo_bombs.telemetry.client": "Client"
 }

@@ -44,6 +44,6 @@
   "fml.menu.mods.info.description.yo_bombs": "Добавляет взрывчатку в качестве оружия и полезного инструмента.",
   "yo_bombs.telemetry.title": "Аналитика",
   "yo_bombs.telemetry.open": "Открыть…",
-  "yo_bombs.telemetry.info": "Общие настройки Yo Telemetry для модов Yori3o. Базовая аналитика включена по умолчанию.",
+  "yo_bombs.telemetry.info": "Общие настройки Yori3o's Telemetry для модов Yori3o. Базовая аналитика включена по умолчанию.",
   "yo_bombs.telemetry.client": "Клиент"
 }
