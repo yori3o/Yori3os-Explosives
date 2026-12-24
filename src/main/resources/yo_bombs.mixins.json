@@ -3,7 +3,6 @@
   "package": "com.yori3o.yo_bombs.common.mixin",
   "compatibilityLevel": "${java}",
   "client": [
-    "TelemetryLifecycleMixin"
   ],
   "mixins": [
     "ExplosionRadiusMixin",
